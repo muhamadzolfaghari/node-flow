@@ -2,7 +2,7 @@
 
 NodeFlow is an open-source, browser-based architecture workspace for creating, analyzing, and editing diagrams from code source, visual canvas, starter templates, and AI agents. Keep editable multi-file projects, live previews, direct canvas tools, live diagnostics, STRIDE threat auditing, request flow simulation, and version checkpoints together. Built for 100% client-side privacy with zero telemetry.
 
-[Open NodeFlow](https://muhamadzolfaghari.github.io/node-flow/) · [Try the examples](screenshots/enterprise/desktop-home.png) · [Open the studio](screenshots/enterprise/desktop-studio.png) · [Formats and limits](docs/FORMATS-ALL.md) · [Competitive research](docs/COMPETITIVE-RESEARCH.md) · [Improvement loop](docs/IMPROVEMENT-LOOP.md)
+[Open NodeFlow](https://muhamadzolfaghari.github.io/node-flow/) · [Try the examples](screenshots/enterprise/desktop-home.png) · [Open the studio](screenshots/enterprise/desktop-studio.png) · [Design system](docs/DESIGN-SYSTEM.md) · [Formats and limits](docs/FORMATS-ALL.md) · [Competitive research](docs/COMPETITIVE-RESEARCH.md) · [Improvement loop](docs/IMPROVEMENT-LOOP.md)
 
 | Home and examples | Source editor and canvas |
 | --- | --- |
